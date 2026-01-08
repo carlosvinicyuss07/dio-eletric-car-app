@@ -8,4 +8,6 @@
     <string name="potencia">Potência</string>
     <string name="recarga">Recarga</string>
     <string name="preco_kwh">Preço kWh</string>
+    <string name="km_percorrido">Km Percorrido</string>
+    <string name="calcular">Calcular</string>
 </resources>
